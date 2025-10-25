@@ -1,0 +1,5 @@
+{
+  "name": "NexziCompiler",
+  "description": "A real-time HTML, CSS, and JavaScript compiler with a live preview pane and an integrated AI coding assistant, NexziChatbot. Created by Shashwat Ranjan Jha.",
+  "requestFramePermissions": []
+}
